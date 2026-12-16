@@ -1,6 +1,6 @@
 # Deep Learning-Based Estimation of Left Ventricular Ejection Fraction from Echocardiogram Videos
 
-**M.Tech major project, Kalinga University** · Author: Aditi Priya
+**M.Tech major project (AI & ML)** · Author: Aditi Priya
 
 > **Status:** Phase I (literature review, dataset study and architecture) is complete. The code in `src/` is a skeleton; training starts in Phase II. No model has been trained and no results are reported yet.
 
