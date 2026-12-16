@@ -1,4 +1,4 @@
-"""Three-stage EF model: U-Net segmentation + (2+1)D encoder + uncertainty head (Phase-II)."""
+"""Three-stage EF model: U-Net segmentation + (2+1)D encoder + uncertainty head."""
 
 
 class EFNet:

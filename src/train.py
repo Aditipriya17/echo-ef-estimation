@@ -1,4 +1,4 @@
-"""Training loop: Gaussian NLL for EF + lambda * (BCE + Dice) for segmentation (Phase-II)."""
+"""Training loop: Gaussian NLL for EF + lambda * (BCE + Dice) for segmentation."""
 
 if __name__ == "__main__":
-    raise SystemExit("Implementation planned for Phase-II")
+    raise SystemExit("Implementation planned")

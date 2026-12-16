@@ -1,4 +1,4 @@
-"""EchoNet-Dynamic video dataset loader (Phase-II).
+"""EchoNet-Dynamic video dataset loader.
 
 Returns clips of shape (3, T, 112, 112), the EF label and, where available, LV masks at ED/ES.
 """

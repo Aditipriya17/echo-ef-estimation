@@ -1,8 +1,8 @@
 # Deep Learning-Based Estimation of Left Ventricular Ejection Fraction from Echocardiogram Videos
 
-**M.Tech major project (AI & ML)** · Author: Aditi Priya
+**Author:** Aditi Priya
 
-> **Status:** Phase I (literature review, dataset study and architecture) is complete. The code in `src/` is a skeleton; training starts in Phase II. No model has been trained and no results are reported yet.
+> **Status:** The design stage (literature review, dataset study and architecture) is complete. The code in `src/` is a skeleton; training starts in the next stage. No model has been trained and no results are reported yet.
 
 > Research project only. Not for clinical use.
 
@@ -30,16 +30,14 @@ Target: match the published EchoNet-Dynamic benchmark (MAE ≈ 4.1 %) with a lig
 
 ## Repository structure
 ```
-docs/        Phase-I dissertation report (PDF + Word)
-presentation/ Phase-I slides
-assets/      Figures used in the report
-src/         Code skeleton for Phase II
+assets/      Architecture diagrams and figures
+src/         Code skeleton for the implementation stage
 requirements.txt
 ```
 
 ## Status
-- [x] Phase-I: literature review, problem identification, dataset study, architecture and evaluation design
-- [ ] Phase-II: baseline reproduction, training, ablations, CAMUS validation, Streamlit demo
+- [x] Design: literature review, problem identification, dataset study, architecture and evaluation design
+- [ ] Implementation: baseline reproduction, training, ablations, CAMUS validation, Streamlit demo
 
 ## Key references
 - Ouyang et al., *Video-based AI for beat-to-beat assessment of cardiac function*, Nature, 2020.
