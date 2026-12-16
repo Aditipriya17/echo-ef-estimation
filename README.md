@@ -1,12 +1,14 @@
 # Deep Learning-Based Estimation of Left Ventricular Ejection Fraction from Echocardiogram Videos
 
-**M.Tech CSE (AI & ML) – Major Project Phase-I (MTCSAIML303P)**
-Kalinga University, Atal Nagar (C.G.) · Session July 2026 – December 2026
-**Author:** Aditi Priya (Roll No. 26125080)
+**M.Tech major project, Kalinga University** · Author: Aditi Priya
+
+> **Status:** Phase I (literature review, dataset study and architecture) is complete. The code in `src/` is a skeleton; training starts in Phase II. No model has been trained and no results are reported yet.
+
+> Research project only. Not for clinical use.
 
 ## Overview
 Ejection fraction (EF), the percentage of blood the left ventricle pumps out with every beat, is the key measure used to diagnose heart failure.
-This project estimates EF directly from apical four-chamber echocardiogram videos using a three-stage deep learning pipeline:
+This project aims to estimate EF directly from apical four-chamber echocardiogram videos using a three-stage deep learning pipeline:
 
 1. **Lightweight U-Net** segments the left ventricle in every frame.
 2. **Spatiotemporal encoder** (R(2+1)D / video transformer) learns cardiac motion.
@@ -14,7 +16,7 @@ This project estimates EF directly from apical four-chamber echocardiogram video
 
 ![Architecture](assets/architecture.png)
 
-## Datasets
+## Planned datasets
 | Dataset | Use |
 |---|---|
 | [EchoNet-Dynamic](https://echonet.github.io/dynamic/) (10,030 A4C videos) | Training / validation / internal test |
@@ -22,15 +24,16 @@ This project estimates EF directly from apical four-chamber echocardiogram video
 
 The datasets are **not** included in this repository. Download them under their research licences and place them in `data/`.
 
-## Evaluation
+## Planned evaluation
 MAE, RMSE, R² (EF regression) · Dice (segmentation) · AUC (EF < 50 %) · uncertainty–error correlation · parameters and inference time.
 Target: match the published EchoNet-Dynamic benchmark (MAE ≈ 4.1 %) with a lighter, explainable model.
 
 ## Repository structure
 ```
 docs/        Phase-I dissertation report (PDF + Word)
+presentation/ Phase-I slides
 assets/      Figures used in the report
-src/         Source code (implementation in Phase-II)
+src/         Code skeleton for Phase II
 requirements.txt
 ```
 
