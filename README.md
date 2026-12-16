@@ -43,3 +43,7 @@ requirements.txt
 - Ouyang et al., *Video-based AI for beat-to-beat assessment of cardiac function*, Nature, 2020.
 - Leclerc et al., *Deep learning for segmentation using an open large-scale dataset in 2D echocardiography*, IEEE TMI, 2019.
 - Tran et al., *A closer look at spatiotemporal convolutions for action recognition*, CVPR, 2018.
+
+## Contact
+
+Aditi Priya · [aditipriya@myyahoo.com](mailto:aditipriya@myyahoo.com)
